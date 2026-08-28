@@ -1,0 +1,21 @@
+# Foundry build artifacts
+out/
+cache/
+broadcast/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Private keys and credentials
+*.pem
+*.key
+id_rsa
+*.p12
+*.pk
+*.keystore
+*.secret
+key.txt
+*.env.local
+<
