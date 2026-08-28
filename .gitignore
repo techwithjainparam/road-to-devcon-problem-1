@@ -1,0 +1,23 @@
+# Foundry
+cache/
+out/
+broadcast/
+
+# Secrets — never commit real credentials (acceptance criterion 8).
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+keystore/
+keystore_*/
+!keystore/.gitkeep
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Node (only needed if the optional resolver script is added later)
+node_modules/
